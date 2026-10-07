@@ -189,6 +189,6 @@ In `COMMAND_STR`, `DELETE_STR` and `STATE_STR`:
 | `--scriptPath <folder>` | Scripts folder (`%script_dir%`) |
 | `--title <key>` | Screen title, a translation key or plain text |
 
-The grid fields `PREVIEW_NEAREST`, `PREVIEW_SQUARE`, `PREVIEW_GRID_COLS`, `PREVIEW_FIT_CONTAIN` and `PREVIEW_HIDE_LABEL` are only used by Theme Selector's grid screens. `PREVIEW_IMAGE_X/Y/WIDTH/HEIGHT` from 1.3.4 are accepted and ignored.
+The grid fields `PREVIEW_NEAREST`, `PREVIEW_SQUARE`, `PREVIEW_GRID_COLS`, `PREVIEW_FIT_CONTAIN` and `PREVIEW_HIDE_LABEL` are only used by apps built on the shared framework with a grid layout; the menu itself always shows a list. `PREVIEW_IMAGE_X/Y/WIDTH/HEIGHT` from 1.3.4 are accepted and ignored.
 
 UI colors (`/etc/options_menu/theme.cfg`) are described in the [README](https://github.com/DefKorns/OptionsMenu#colors).

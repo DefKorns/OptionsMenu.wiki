@@ -30,7 +30,6 @@ Entries you can't use right now are hidden: the USB ones when no USB/SD drive is
 | Network › | [Network and Wi-Fi](Network-and-Wi-Fi) |
 | Saved Games › | [Back up and restore your saves](Saved-Games) |
 | Language › | Menu language; the menu restarts in the new language |
-| Theme Options › | Added by [Theme Selector](https://github.com/DefKorns/om_theme-selector) |
 | Advanced Options › | [Controller, diagnostics and system tools](Advanced-Options) |
 
 > **Exit RetroArch before shutting down or restarting from the menu**, or you may lose saves.

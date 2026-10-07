@@ -40,4 +40,4 @@ Your button combo, language and Home combo settings are kept.
 
 ## Uninstalling
 
-From hakchi, **Modules → Uninstall extra modules**, or from the console itself with **Advanced Options → Module Uninstaller**. Mods that plug into the menu, like Theme Selector, stop working without it.
+From hakchi, **Modules → Uninstall extra modules**, or from the console itself with **Advanced Options → Module Uninstaller**. Mods that plug into the menu stop working without it.
