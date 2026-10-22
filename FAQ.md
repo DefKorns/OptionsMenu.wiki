@@ -14,7 +14,7 @@ Uninstall and reinstall the menu from hakchi, or delete `/etc/options_menu/butto
 
 Entries that can't work right now are hidden:
 
-- USB entries (backups to USB, Saved Games, logs) need a USB/SD drive connected
+- USB entries (backups to USB, Save Manager, logs) need a USB/SD drive connected
 - **RetroArch** needs RetroArch installed
 - **Restore Wifi Config** needs a backup to restore
 - **Epilepsy protection** is NES/Famicom only, **Start on 2nd controller** Famicom only

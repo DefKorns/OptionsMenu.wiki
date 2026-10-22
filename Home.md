@@ -8,7 +8,7 @@ It's my continuation of [CompCom's Options Menu](https://github.com/CompCom/Opti
 
 1. **[Installation](Installation)** — which build to pick and how to install it
 2. **[Using the menu](Using-the-menu)** — opening it, the buttons, power options
-3. The menus: **[RetroArch](RetroArch)**, **[Network and Wi-Fi](Network-and-Wi-Fi)**, **[Saved Games](Saved-Games)**, **[Advanced Options](Advanced-Options)**
+3. The menus: **[RetroArch](RetroArch)**, **[Network and Wi-Fi](Network-and-Wi-Fi)**, **[Save Manager](Saved-Games)**, **[Advanced Options](Advanced-Options)**
 4. **[FAQ](FAQ)** — common questions and problems
 
 Making an hmod? **[Creating a plugin](Creating-a-plugin)** walks you through adding your own entries and screens, and **[Building](Building)** covers compiling the menu itself.
@@ -16,8 +16,8 @@ Making an hmod? **[Creating a plugin](Creating-a-plugin)** walks you through add
 ## What's new compared to 1.3.4
 
 - **New look:** smooth TTF fonts, preview icons, toggle switches, submenu markers and button hints, with colors you can change
-- **9 languages:** English, Français, Deutsch, Español, Italiano, Nederlands, Português, Русский, 日本語
-- **New menus:** Controller (autofire, Home combo, Start on the 2nd Famicom controller), Diagnostics, Saved Games, Wi-Fi backups, epilepsy protection
+- **9 languages:** English, Français, Deutsch, Español, Italiano, Nederlands, Português, Русский, 日本語, following the console's own language unless you pick one
+- **New menus:** Controller (autofire, Home combo, Start on the 2nd Famicom controller), Diagnostics, Save Manager, Wi-Fi backups, epilepsy protection
 - Entries that need a USB/SD drive or a missing component are hidden instead of failing
 - Lists such as Wi-Fi backups let you delete entries by holding **B**
 - The opening combo is picked automatically for consoles without shoulder buttons

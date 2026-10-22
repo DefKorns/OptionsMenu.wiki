@@ -13,15 +13,27 @@ Installing one removes the other.
 
 ## From my Mod Hub (recommended)
 
-1. In hakchi, open **Manage repositories** and add:
+1. In hakchi, choose **Modules → Manage mod repositories**:
+
+   ![Manage mod repositories](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/store_01_manage_repositories.png)
+
+2. Under **Add New Repository**, enter a name (e.g. `DefKorns Store`) and this URL, then click **Add Repository**:
 
    ```text
    https://defkorns.github.io/hakchi-repo/
    ```
 
-2. Install **Options Menu** (or **Options Menu (compat)**) from the hub.
+   ![Add the repository](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/store_02_add_repository.png)
 
-New versions show up in the hub automatically.
+3. Open it from **Modules → DefKorns Store**:
+
+   ![Open the store](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/store_03_open_store.png)
+
+4. In the **Options Menu** tab, select **Options Menu** (or **Options Menu (compat)**) and click **Download and Install Module**:
+
+   ![Options Menu tab](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/store_05_options_menu.png)
+
+New versions show up in the hub automatically: each mod's page shows its **Latest Version** next to your **Installed Version**.
 
 ## By hand
 

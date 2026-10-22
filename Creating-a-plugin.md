@@ -161,7 +161,7 @@ One file per entry, named `cNNNN_Name`. One `FIELD=value` per line, no spaces ar
 | Field | Description |
 | --- | --- |
 | `COMMAND_NAME` | Label, or a translation key |
-| `COMMAND_TYPE` | `INTERNAL` shows the output in the menu's console; `EXTERNAL` runs the command with the menu paused |
+| `COMMAND_TYPE` | `INTERNAL` shows the output in the menu's console; `EXTERNAL` runs the command with the menu paused; `DOWNLOAD` runs it on a progress screen with a bar and B to cancel (use `omDownload`, see [Script helpers](#script-helpers)); `CHOICE` makes the entry a value picker |
 | `COMMAND_STR` | Single-line command. Use a script for anything longer |
 | `RESTART_UI` | External only. `FALSE` leaves the console's UI paused; resume it with `/bin/sh /etc/options_menu/scripts/ResumeUI.sh` when you're done |
 | `IGNORE_INTERRUPT` | `TRUE`: B doesn't interrupt an internal command while it runs |
@@ -172,7 +172,13 @@ One file per entry, named `cNNNN_Name`. One `FIELD=value` per line, no spaces ar
 | `STATE_STR` | Prints the state; makes the entry a switch |
 | `DELETE_STR` | Run when the user holds B on the entry and confirms |
 | `DELETE_CONFIRM_KEY` | Translation key for that confirmation (default: "Delete this item?") |
+| `DELETE_BLOCKED_KEY` | Translation key: holding B shows this message instead of asking to delete, for entries that can't be removed right now |
 | `PREVIEW_IMAGE` | PNG shown in the detail panel, scaled to fit. 200×140 matches the built-in icons |
+| `CHOICE_LIST` | `CHOICE` only. Prints one `value<TAB>label<TAB>preview` line per option; the label can be a translation key, the preview is optional |
+| `CHOICE_GET` | `CHOICE` only. Prints the stored value; empty means *Automatic* |
+| `CHOICE_SET` | `CHOICE` only. Stores the value picked; `%value%` is replaced by it (empty for *Automatic*) |
+| `CHOICE_AUTO` | `CHOICE` only. Translation key of the *Automatic* option |
+| `CHOICE_RESOLVED` | `CHOICE` only. Prints the value *Automatic* stands for |
 
 In `COMMAND_STR`, `DELETE_STR` and `STATE_STR`:
 
@@ -192,3 +198,20 @@ In `COMMAND_STR`, `DELETE_STR` and `STATE_STR`:
 The grid fields `PREVIEW_NEAREST`, `PREVIEW_SQUARE`, `PREVIEW_GRID_COLS`, `PREVIEW_FIT_CONTAIN` and `PREVIEW_HIDE_LABEL` are only used by apps built on the shared framework with a grid layout; the menu itself always shows a list. `PREVIEW_IMAGE_X/Y/WIDTH/HEIGHT` from 1.3.4 are accepted and ignored.
 
 UI colors (`/etc/options_menu/theme.cfg`) are described in the [README](https://github.com/DefKorns/OptionsMenu#colors).
+
+## Script helpers
+
+Your scripts can `source /etc/options_menu/scripts/om_functions` for the helpers the menu's own scripts use. The main ones:
+
+| Function | What it does |
+| --- | --- |
+| `translate <key>` | Prints the string for the menu's current language |
+| `omSplash <key...>` | Draws one translated line per key, full screen |
+| `omLoading [key...]` | Same, with a moving bar, until your script exits; "Loading" without keys |
+| `omDownload <out> <url> [fallback...]` | Downloads a file, printing progress for a `DOWNLOAD` entry; exit code 3 means no free space |
+| `omDownloadAll <list> <handler> [keep]` | Downloads a list of files over one connection |
+| `omUnpack <tar.gz> <dir>` | Unpacks an archive if it fits, then removes it |
+| `omReloadMenu` / `omReloadMenuLater` | Stops the UI and reloads the current Home folder, keeping your splash text on screen |
+| `enableCmds` / `disableCmds <name...>` | Show or hide entries by renaming `$enable_<name>` / `$disable_<name>` |
+
+Since 2.1.0, scripts started from the menu no longer hold `/dev/fb0`, so they can call `chmenu` (or anything else that runs `uistop`) without being killed. On 2.0.0 they still hold it: hand such a command to hakchi's `remote-exec` instead, by writing it to `/var/exec.flag`.

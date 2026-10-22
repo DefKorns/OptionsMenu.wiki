@@ -1,6 +1,6 @@
 # Network and Wi-Fi
 
-You need a USB Wi-Fi adapter and the [Hakchi Wi-Fi mod (WPA Supplicant)](https://hakchi.net/hakchi/hmods/wpa-supplicant.hmod).
+You need a USB Wi-Fi adapter and the Hakchi Wi-Fi mod (WPA Supplicant), from **Modules → KMFDManic Store** in hakchi. The recommended adapter is the TP-Link TL-WN725N (Realtek 8188 chipset); others may work, but aren't guaranteed to.
 
 ## Connection
 

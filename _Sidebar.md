@@ -12,7 +12,7 @@
 
 - [RetroArch](RetroArch)
 - [Network and Wi-Fi](Network-and-Wi-Fi)
-- [Saved Games](Saved-Games)
+- [Save Manager](Saved-Games)
 - [Advanced Options](Advanced-Options)
   - [Controller](Advanced-Options#controller)
   - [Diagnostics](Advanced-Options#diagnostics)

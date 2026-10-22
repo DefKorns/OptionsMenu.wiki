@@ -28,8 +28,8 @@ Entries you can't use right now are hidden: the USB ones when no USB/SD drive is
 | Reboot Device | Safely restarts the console |
 | RetroArch › | [RetroArch](RetroArch) settings, backups and BIOS files |
 | Network › | [Network and Wi-Fi](Network-and-Wi-Fi) |
-| Saved Games › | [Back up and restore your saves](Saved-Games) |
-| Language › | Menu language; the menu restarts in the new language |
+| Save Manager › | [Back up, restore and clean up your saves](Saved-Games) |
+| Language › | Menu language: *Automatic* follows the console's own language, or pick one. The menu restarts in the new language |
 | Advanced Options › | [Controller, diagnostics and system tools](Advanced-Options) |
 
 > **Exit RetroArch before shutting down or restarting from the menu**, or you may lose saves.
