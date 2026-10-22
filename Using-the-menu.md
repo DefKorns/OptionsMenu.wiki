@@ -21,6 +21,9 @@ Entries you can't use right now are hidden: the USB ones when no USB/SD drive is
 
 ## Main menu
 
+![Main menu](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_01_main_menu.png)
+
+
 | Entry | What it does |
 | --- | --- |
 | Hibernate/Standby | Low-power modes (see below) |
@@ -50,6 +53,9 @@ Wake it with the controller:
 
 ## Language
 
-English, Français, Deutsch, Español, Italiano, Nederlands, Português (Europeu), Русский and 日本語. Mods that plug into the menu follow the same language when they have a translation for it, and fall back to English otherwise.
+![Language](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_08_language.png)
+
+
+English, Français, Deutsch, Español, Italiano, Nederlands, Português (Europeu), Русский and 日本語. Press **Left**/**Right** on **Options Menu language** to pick one; **Automatic**, the default (**Y** goes back to it), follows the console's own language. Mods that plug into the menu follow the same language when they have a translation for it, and fall back to English otherwise.
 
 For smoother Japanese text, install the [Japanese Font Pack](https://github.com/DefKorns/OptionsMenu-JapaneseFontPack).

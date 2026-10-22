@@ -6,6 +6,9 @@ It's my continuation of [CompCom's Options Menu](https://github.com/CompCom/Opti
 
 ## Start here
 
+![Main menu](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_01_main_menu.png)
+
+
 1. **[Installation](Installation)** — which build to pick and how to install it
 2. **[Using the menu](Using-the-menu)** — opening it, the buttons, power options
 3. The menus: **[RetroArch](RetroArch)**, **[Network and Wi-Fi](Network-and-Wi-Fi)**, **[Save Manager](Saved-Games)**, **[Advanced Options](Advanced-Options)**
@@ -15,7 +18,9 @@ Making an hmod? **[Creating a plugin](Creating-a-plugin)** walks you through add
 
 ## What's new compared to 1.3.4
 
-- **New look:** smooth TTF fonts, preview icons, toggle switches, submenu markers and button hints, with colors you can change
+- **New look:** smooth TTF fonts, preview icons, toggle switches, submenu markers and button hints, with colors you can change in `/etc/options_menu/theme.cfg` (see the [README](https://github.com/DefKorns/OptionsMenu#colors))
+
+  ![Custom colors](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_02_custom_colors.png)
 - **9 languages:** English, Français, Deutsch, Español, Italiano, Nederlands, Português, Русский, 日本語, following the console's own language unless you pick one
 - **New menus:** Controller (autofire, Home combo, Start on the 2nd Famicom controller), Diagnostics, Save Manager, Wi-Fi backups, epilepsy protection
 - Entries that need a USB/SD drive or a missing component are hidden instead of failing

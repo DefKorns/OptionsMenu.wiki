@@ -4,6 +4,9 @@ You need a USB Wi-Fi adapter and the Hakchi Wi-Fi mod (WPA Supplicant), from **M
 
 ## Connection
 
+![Network](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_05_network.png)
+
+
 | Entry | What it does |
 | --- | --- |
 | Display IP Address | Shows the console's local IP and your public IP |

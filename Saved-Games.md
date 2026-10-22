@@ -1,5 +1,8 @@
 # Save Manager
 
+![Save Manager](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_03_save_manager.png)
+
+
 Needs a USB/SD drive with your saves on it. One screen lists the actions on the left; the right panel explains the selected one and shows how many saves are on the console, in the USB backup, left over from removed games and moved aside. Every action asks for confirmation: **Start + Select** for the ones that overwrite or move saves, **A** for bringing back the saves of removed games, which never overwrites anything.
 
 | Action | What it does |

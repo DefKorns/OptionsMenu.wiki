@@ -1,5 +1,8 @@
 # Advanced Options
 
+![Advanced Options](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_07_advanced_options.png)
+
+
 | Entry | What it does |
 | --- | --- |
 | [Controller ›](#controller) | Opening combo, autofire, Home combo |
@@ -10,6 +13,9 @@
 | [Module Uninstaller](#module-uninstaller) | Remove hmods from the console |
 
 ## Controller
+
+![Controller](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_04_controller.png)
+
 
 | Entry | What it does |
 | --- | --- |
@@ -23,6 +29,9 @@
 Everything except the opening combo applies right away.
 
 ## Diagnostics
+
+![Diagnostics](https://raw.githubusercontent.com/wiki/DefKorns/OptionsMenu/images/om_06_diagnostics.png)
+
 
 | Entry | What it does |
 | --- | --- |
